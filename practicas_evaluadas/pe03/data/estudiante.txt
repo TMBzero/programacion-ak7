@@ -1,0 +1,3 @@
+Nombre = Esteban Morales Cubillo
+Correo = estebanjose1223@gmail.com
+Materias = Matematicas, Fisica, Quimica
